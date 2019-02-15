@@ -14,11 +14,13 @@ php-fpm 有三个特点
 
 第一步：通过 LD_PRELOAD 把 koala-recorder-loader.so 注入到 php-fpm 的父进程里
 
+![](https://github.com/didichuxing/rdebug/blob/master/doc/images/wiki-fpm-1.png)
  
 这个时候 php-fpm 的所有 send/recv 等操作都是要经过这个 koala-libc.so 了。只是因为实际的 recorder 还没有加载，所有的调用是直接透传的。
 
 第二步：php-fpm fork 子进程
 
+![](https://github.com/didichuxing/rdebug/blob/master/doc/images/wiki-fpm-2.png)
  
 fork出来的子进程继承了父进程的所有状态。当然也就继承了我们注入的 koala-libc.so。子进程的 libc 函数调用同样是被我们拦截了的。
 
@@ -26,6 +28,7 @@ php-fpm worker 启动之后会对父进程监听端口的 socket fd 做 accept �
 
 第三步：koala-libc.so 加载 koala-recorder.so
 
+![](https://github.com/didichuxing/rdebug/blob/master/doc/images/wiki-fpm-3.png)
  
 koala-libc.so 会在拦截到 accept 函数调用的时候用 dlopen 加载 koala-recorder.so（用 Golang 编写的）。然后所有的 send/recv 等操作都会复制一份给 koala-recorder.so 实现录制。
 
