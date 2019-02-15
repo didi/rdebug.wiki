@@ -4,7 +4,7 @@
     - [回放剧本的传递](https://github.com/didichuxing/rdebug/wiki/%E5%9B%9E%E6%94%BE%E5%89%A7%E6%9C%AC%E7%9A%84%E4%BC%A0%E9%80%92)
     - [回放结果的收集](https://github.com/didichuxing/rdebug/wiki/%E5%9B%9E%E6%94%BE%E7%BB%93%E6%9E%9C%E7%9A%84%E6%94%B6%E9%9B%86)
     - [时间回放的原理](https://github.com/didichuxing/rdebug/wiki/%E6%97%B6%E9%97%B4%E5%9B%9E%E6%94%BE%E7%9A%84%E5%8E%9F%E7%90%86)
-    - 重定向目录的原理
+    - [重定向目录的原理](https://github.com/didichuxing/rdebug/wiki/%E9%87%8D%E5%AE%9A%E5%90%91%E7%9B%AE%E5%BD%95%E7%9A%84%E5%8E%9F%E7%90%86)
     - 回放 apollo 开关和文件配置的原理
     - 记录回放时走过的函数调用链的原理
 
