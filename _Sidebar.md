@@ -12,4 +12,4 @@
     - [libc 拦截的实现](https://github.com/didichuxing/rdebug/wiki/libc-%E6%8B%A6%E6%88%AA%E7%9A%84%E5%AE%9E%E7%8E%B0)
     - [请求和响应切分原理](https://github.com/didichuxing/rdebug/wiki/%E8%AF%B7%E6%B1%82%E5%92%8C%E5%93%8D%E5%BA%94%E5%88%87%E5%88%86%E5%8E%9F%E7%90%86)
     - [与 php-fpm 配合原理](https://github.com/didichuxing/rdebug/wiki/%E4%B8%8E-php-fpm-%E9%85%8D%E5%90%88%E5%8E%9F%E7%90%86)
-    - 录制流量的发送和存储
+    - [录制流量的发送和存储](https://github.com/didichuxing/rdebug/wiki/%E5%BD%95%E5%88%B6%E6%B5%81%E9%87%8F%E7%9A%84%E5%8F%91%E9%80%81%E5%92%8C%E5%AD%98%E5%82%A8)
