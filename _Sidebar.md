@@ -7,7 +7,7 @@
     - [重定向目录的原理](https://github.com/didichuxing/rdebug/wiki/%E9%87%8D%E5%AE%9A%E5%90%91%E7%9B%AE%E5%BD%95%E7%9A%84%E5%8E%9F%E7%90%86)
     - [回放 apollo 开关和文件配置的原理](https://github.com/didichuxing/rdebug/wiki/%E5%9B%9E%E6%94%BE-apollo-%E5%BC%80%E5%85%B3%E5%92%8C%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE%E7%9A%84%E5%8E%9F%E7%90%86)
 
-- 流量录制实现原理
+- [流量录制实现原理](https://github.com/didichuxing/rdebug/wiki/%E6%B5%81%E9%87%8F%E5%BD%95%E5%88%B6%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
     - 实现 rpc 调用链跟踪
     - 拦截点的选取
     - libc 拦截的实现
