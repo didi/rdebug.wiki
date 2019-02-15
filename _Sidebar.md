@@ -1,6 +1,6 @@
 - [流量回放实现原理](https://github.com/didichuxing/rdebug/wiki/%E6%B5%81%E9%87%8F%E5%9B%9E%E6%94%BE%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
     - [请求匹配](https://github.com/didichuxing/rdebug/wiki/%E8%AF%B7%E6%B1%82%E5%8C%B9%E9%85%8D)
-    - outbound 请求拦截原理
+    - [outbound 请求拦截原理](https://github.com/didichuxing/rdebug/wiki/outbound-%E8%AF%B7%E6%B1%82%E6%8B%A6%E6%88%AA%E5%8E%9F%E7%90%86)
     - 回放剧本的传递
     - 回放结果的收集
     - midi 检查的原理
