@@ -8,8 +8,7 @@
     - [回放 apollo 开关和文件配置的原理](https://github.com/didichuxing/rdebug/wiki/%E5%9B%9E%E6%94%BE-apollo-%E5%BC%80%E5%85%B3%E5%92%8C%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE%E7%9A%84%E5%8E%9F%E7%90%86)
 
 - [流量录制实现原理](https://github.com/didichuxing/rdebug/wiki/%E6%B5%81%E9%87%8F%E5%BD%95%E5%88%B6%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
-    - 实现 rpc 调用链跟踪
-    - 拦截点的选取
+    - [拦截点的选取](https://github.com/didichuxing/rdebug/wiki/%E6%8B%A6%E6%88%AA%E7%82%B9%E7%9A%84%E9%80%89%E5%8F%96)
     - libc 拦截的实现
     - Go语言下拦截的实现
     - 请求和响应切分原理
