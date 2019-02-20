@@ -14,7 +14,7 @@ if envarg.IsReplaying() {
 }
 ```
 
-本来 libc 拦截下来，在 Go 的代码里改一下 addr 对象的内容就可以的简单事情。
+本来 libc 拦截下来，在 Go 的代码里改一下 addr 对象的内容就可以。
 
 因为 Go 对于 struct 里小写开头的 field 无法直接读写。所以，实际的实现是通过反射知道 struct field offset。然后通过 unsafe pointer 用指针运算绕过 Go 的可见性检查直接修改的。
 
